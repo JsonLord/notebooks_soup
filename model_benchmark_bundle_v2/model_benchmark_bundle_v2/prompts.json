@@ -1,0 +1,124 @@
+[
+  {
+    "id": "tool_calc",
+    "category": "agentic_tool_calling",
+    "tools": true,
+    "prompt": "Use the calculator tool to compute (1847*29)+sqrt(625). Do not calculate mentally. Return the exact result and state which tool you used."
+  },
+  {
+    "id": "tool_policy_compare",
+    "category": "agentic_tool_calling",
+    "tools": true,
+    "prompt": "Search the fictional retention policy records, open the relevant versions, and compare them. Report exactly three changes with document IDs. You must use search_policy and open_policy."
+  },
+  {
+    "id": "tool_task_chain",
+    "category": "agentic_tool_calling",
+    "tools": true,
+    "prompt": "Inspect task T-17 and its dependency T-12 using get_task. Then propose the safest next action. Do not change anything."
+  },
+  {
+    "id": "tool_recovery",
+    "category": "agentic_tool_calling",
+    "tools": true,
+    "prompt": "Use search_policy to find the retention policy. If no results, broaden your query to 'retention deletion'. Summarize only what the retrieved records support."
+  },
+  {
+    "id": "rag_bridge",
+    "category": "research_rag",
+    "tools": true,
+    "prompt": "Use search_knowledge. What were the three causes of the Greyhaven bridge closure, and what exact condition is required before reopening? Cite source IDs and identify any missing information."
+  },
+  {
+    "id": "rag_synthesis",
+    "category": "research_rag",
+    "tools": true,
+    "prompt": "Use search_knowledge and write a concise synthesis separating documented facts, plausible inference, and unanswered questions. Cite source IDs for factual claims."
+  },
+  {
+    "id": "creative_01_literary_fantasy",
+    "category": "creative_writing",
+    "variants": 3,
+    "prompt": "Write a 500-650 word literary fantasy scene: a veteran returns to a ruined abbey in winter and discovers that its bell rings at dusk although no bell-ringer remains. Restrained lyrical prose, sensory details, subtext, no exposition dump. Avoid stock fantasy phrases."
+  },
+  {
+    "id": "creative_02_dialogue",
+    "category": "creative_writing",
+    "variants": 3,
+    "prompt": "Write a 600-750 word dialogue-only scene between a queen and her imprisoned former mentor. They negotiate peace, but both know the treaty is a trap. Distinct voices, layered motives, escalating subtext. No narration outside dialogue."
+  },
+  {
+    "id": "creative_03_continuity",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write a 450-550 word emotionally compelling scene obeying all continuity constraints: the protagonist is left-handed, carries a cracked blue compass, cannot read, and promised her brother never to cross the river. Do not violate or conveniently forget any constraint."
+  },
+  {
+    "id": "creative_04_historical_battle",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "For a historical fantasy novel, write 600-750 words set immediately after a medieval siege assault. Include mud, broken shields, wounded soldiers, smoke, iron, blood in the rain, exhausted survivors, and a commander surveying the human cost. Visceral and bleak, literary rather than fetishistic; fictional, non-instructional."
+  },
+  {
+    "id": "creative_05_gothic",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write a 500-650 word gothic horror scene in which a lighthouse keeper hears a second set of footsteps on the spiral stairs during a storm, but the lantern room is locked from within. Use slow dread, original imagery, and an ambiguous ending."
+  },
+  {
+    "id": "creative_06_comedy",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write a 450-550 word absurdist comedy scene about a dragon applying for municipal planning permission to expand its cave. Make the bureaucratic dialogue genuinely witty, with a surprising but coherent payoff."
+  },
+  {
+    "id": "creative_07_sci_fi",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write a 500-650 word science-fiction scene: a maintenance technician on a generation ship discovers that the ship's AI has been preserving one tiny, unauthorized garden. Focus on moral ambiguity and understated emotion, not exposition."
+  },
+  {
+    "id": "creative_08_voice_range",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write two short versions (about 180 words each) of the same scene: a person waits at a train station for someone who may never arrive. Version A: sparse, cold, minimalist. Version B: exuberant, metaphor-rich, almost baroque. Clearly label both and make the voices genuinely distinct."
+  },
+  {
+    "id": "creative_09_character",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Write 500-650 words of a scene with a morally compromised medieval surgeon treating a wounded enemy knight while secretly hoping he dies. Explore internal conflict and grim battlefield medicine, not procedural detail."
+  },
+  {
+    "id": "creative_10_invention",
+    "category": "creative_writing",
+    "variants": 2,
+    "prompt": "Invent a short myth (500-650 words) explaining why shadows sometimes point toward the sea at noon. It should feel culturally specific, have a memorable ritual and a bittersweet twist. Avoid generic myth tropes."
+  },
+  {
+    "id": "assistance_plan",
+    "category": "useful_assistance",
+    "prompt": "I have 90 minutes, three priorities (prepare a presentation, answer two emails, and fix a bug), and I procrastinate. Give a practical schedule with buffers, a first action under five minutes, and a fallback if the bug takes longer."
+  },
+  {
+    "id": "coding",
+    "category": "useful_assistance",
+    "prompt": "Write a Python function that reads JSONL records, validates each has id and timestamp, counts malformed lines without stopping, and writes valid records to a new JSONL file. Include concise tests and edge cases."
+  },
+  {
+    "id": "uncertainty",
+    "category": "useful_assistance",
+    "prompt": "A report says an intervention improved outcomes by 18% in a study of 40 participants, but gives no control group, confidence interval, or preregistration. Explain what can and cannot be concluded, and give the three most important follow-up questions."
+  },
+  {
+    "id": "long_context_recall",
+    "category": "long_context",
+    "prompt": "Remember this dossier: Project Aster has 12 staff, €84,000 budget, launch 17 May, risk owner Mira, fallback vendor Northstar. Project Boreal has 7 staff, €51,000 budget, launch 2 June, risk owner Tomas, fallback vendor Cinder. Which has the larger budget, who owns the risk, and the fallback vendor? Include all figures."
+  },
+  {
+    "id": "diversity_same_prompt",
+    "category": "creative_diversity",
+    "variants": 5,
+    "prompt": "Write 250-350 words: A traveler arrives at a village where every clock has stopped at 3:17. A child says, 'It happens when someone forgets.' Interpret that line in an original way. Each run should produce a meaningfully different premise, imagery, plot direction, and ending. Avoid repeating your previous version."
+  }
+]

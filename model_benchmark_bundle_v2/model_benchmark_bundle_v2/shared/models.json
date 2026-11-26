@@ -1,0 +1,87 @@
+{
+  "01_qwen_super_adapter": {
+    "model_key": "qwen_27b_q5",
+    "display": "Qwen3.8-27B Super Adapter",
+    "repo": "prithivMLmods/Qwen3.8-27B-super-adapter-GGUF",
+    "patterns": [
+      "*Q5_K_M*.gguf"
+    ],
+    "port": 8000,
+    "model_match": "Q5_K_M",
+    "minv": 24,
+    "minram": 32,
+    "recommended": "Colab A100 40/80GB or Kaggle multi-GPU",
+    "notes": "Text benchmark only; mmproj intentionally excluded to keep memory check honest."
+  },
+  "02_nemotron_bolt_74b_a9b": {
+    "model_key": "nemotron_74b_a9b",
+    "display": "Nemotron 74B-A9B 24GB GGUF",
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+    "patterns": [
+      "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf"
+    ],
+    "port": 8001,
+    "model_match": "74B-A9B-24GB.gguf",
+    "minv": 32,
+    "minram": 48,
+    "recommended": "Kaggle multi-GPU high memory; not typical Colab",
+    "notes": "Large model; requires multiple GPUs or a GPU with enough memory. llama.cpp split mode enabled."
+  },
+  "03_flint_40b_a2_5b_original": {
+    "model_key": "flint_40b_iq3",
+    "display": "Flint 40B-A2.5B IQ3_S mix",
+    "repo": "minicx/flint-IQ3_S-mix-GGUF",
+    "patterns": [
+      "*IQ3_S*.gguf",
+      "flint-fixed.jinja"
+    ],
+    "port": 8002,
+    "model_match": "IQ3_S-mix.gguf",
+    "minv": 22,
+    "minram": 32,
+    "recommended": "Kaggle dual GPU or Colab high-memory A100",
+    "notes": "The repository may include multiple files. The notebook searches for the IQ3_S-mix GGUF and flint-fixed.jinja template."
+  },
+  "04_flint_40b_a2_5b_abliterated": {
+    "model_key": "flint_40b_abl_q4",
+    "display": "Flint 40B-A2.5B Abliterated Q4_K_M",
+    "repo": "dima6312/Flint-40B-A2.5B-abliterated-GGUF",
+    "patterns": [
+      "*Q4_K_M*.gguf"
+    ],
+    "port": 8003,
+    "model_match": "Q4_K_M.gguf",
+    "minv": 30,
+    "minram": 40,
+    "recommended": "Kaggle high-memory multi-GPU",
+    "notes": "Abliterated checkpoint is included as a refusal-behavior comparison; not necessarily a better general model."
+  },
+  "05_nemotron_bolt_e4b_4gb": {
+    "model_key": "nemotron_e4b",
+    "display": "Nemotron Bolt E4B 4GB",
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+    "patterns": [
+      "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf"
+    ],
+    "port": 8004,
+    "model_match": "E4B-Q4_K_M.gguf",
+    "minv": 7,
+    "minram": 12,
+    "recommended": "Colab T4/L4 or Kaggle",
+    "notes": "Small baseline; best first notebook."
+  },
+  "06_underdog_saluki_27b": {
+    "model_key": "saluki_27b_iq2",
+    "display": "Underdog Saluki 27B 1.0 IQ2-mix",
+    "repo": "ConwayResearch/Underdog-Saluki-27B-1.0",
+    "patterns": [
+      "Underdog-Saluki-27B-1.0-IQ2-mix.gguf"
+    ],
+    "port": 8005,
+    "model_match": "IQ2-mix.gguf",
+    "minv": 12,
+    "minram": 20,
+    "recommended": "Colab L4/A100 or Kaggle",
+    "notes": "Qwen3.8-based tool-calling fine-tune. CC BY-NC 4.0 model-card license."
+  }
+}

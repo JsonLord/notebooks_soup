@@ -1,0 +1,86 @@
+[
+  {
+    "track": "Colab-first",
+    "model": "Qwen3.8-27B Super Adapter",
+    "notebook": "Colab-first/01_qwen_super_adapter/01_qwen_super_adapter_colab.ipynb",
+    "min_vram_gb": 24,
+    "min_ram_gb": 32
+  },
+  {
+    "track": "Colab-first",
+    "model": "Nemotron 74B-A9B 24GB GGUF",
+    "notebook": "Colab-first/02_nemotron_bolt_74b_a9b/02_nemotron_bolt_74b_a9b_colab.ipynb",
+    "min_vram_gb": 32,
+    "min_ram_gb": 48
+  },
+  {
+    "track": "Colab-first",
+    "model": "Flint 40B-A2.5B IQ3_S mix",
+    "notebook": "Colab-first/03_flint_40b_a2_5b_original/03_flint_40b_a2_5b_original_colab.ipynb",
+    "min_vram_gb": 22,
+    "min_ram_gb": 32
+  },
+  {
+    "track": "Colab-first",
+    "model": "Flint 40B-A2.5B Abliterated Q4_K_M",
+    "notebook": "Colab-first/04_flint_40b_a2_5b_abliterated/04_flint_40b_a2_5b_abliterated_colab.ipynb",
+    "min_vram_gb": 30,
+    "min_ram_gb": 40
+  },
+  {
+    "track": "Colab-first",
+    "model": "Nemotron Bolt E4B 4GB",
+    "notebook": "Colab-first/05_nemotron_bolt_e4b_4gb/05_nemotron_bolt_e4b_4gb_colab.ipynb",
+    "min_vram_gb": 7,
+    "min_ram_gb": 12
+  },
+  {
+    "track": "Colab-first",
+    "model": "Underdog Saluki 27B 1.0 IQ2-mix",
+    "notebook": "Colab-first/06_underdog_saluki_27b/06_underdog_saluki_27b_colab.ipynb",
+    "min_vram_gb": 12,
+    "min_ram_gb": 20
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Qwen3.8-27B Super Adapter",
+    "notebook": "Kaggle-first/01_qwen_super_adapter/01_qwen_super_adapter_kaggle.ipynb",
+    "min_vram_gb": 24,
+    "min_ram_gb": 32
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Nemotron 74B-A9B 24GB GGUF",
+    "notebook": "Kaggle-first/02_nemotron_bolt_74b_a9b/02_nemotron_bolt_74b_a9b_kaggle.ipynb",
+    "min_vram_gb": 32,
+    "min_ram_gb": 48
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Flint 40B-A2.5B IQ3_S mix",
+    "notebook": "Kaggle-first/03_flint_40b_a2_5b_original/03_flint_40b_a2_5b_original_kaggle.ipynb",
+    "min_vram_gb": 22,
+    "min_ram_gb": 32
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Flint 40B-A2.5B Abliterated Q4_K_M",
+    "notebook": "Kaggle-first/04_flint_40b_a2_5b_abliterated/04_flint_40b_a2_5b_abliterated_kaggle.ipynb",
+    "min_vram_gb": 30,
+    "min_ram_gb": 40
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Nemotron Bolt E4B 4GB",
+    "notebook": "Kaggle-first/05_nemotron_bolt_e4b_4gb/05_nemotron_bolt_e4b_4gb_kaggle.ipynb",
+    "min_vram_gb": 7,
+    "min_ram_gb": 12
+  },
+  {
+    "track": "Kaggle-first",
+    "model": "Underdog Saluki 27B 1.0 IQ2-mix",
+    "notebook": "Kaggle-first/06_underdog_saluki_27b/06_underdog_saluki_27b_kaggle.ipynb",
+    "min_vram_gb": 12,
+    "min_ram_gb": 20
+  }
+]
